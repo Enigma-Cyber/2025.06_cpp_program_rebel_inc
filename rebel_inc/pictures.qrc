@@ -1,0 +1,157 @@
+<RCC>
+    <qresource prefix="/starter_widget">
+        <file>Resources/pictures/starter_widget/rebel_inc_icon.png</file>
+        <file>Resources/pictures/starter_widget/background.png</file>
+        <file>Resources/pictures/starter_widget/background_.png</file>
+        <file>Resources/pictures/starter_widget/background2.png</file>
+        <file>Resources/pictures/starter_widget/info.svg</file>
+        <file>Resources/pictures/starter_widget/photo.jpg</file>
+    </qresource>
+    <qresource prefix="/map_plain_widget">
+        <file>Resources/pictures/map_plain_widget/background.png</file>
+        <file>Resources/pictures/map_plain_widget/background3.png</file>
+        <file>Resources/pictures/map_plain_widget/icon.png</file>
+    </qresource>
+    <qresource prefix="/game_process">
+        <file>Resources/pictures/game_process/timer.png</file>
+        <file>Resources/pictures/game_process/corruption.svg</file>
+        <file>Resources/pictures/game_process/inflation.svg</file>
+        <file>Resources/pictures/game_process/money.svg</file>
+        <file>Resources/pictures/game_process/support.svg</file>
+        <file>Resources/pictures/game_process/menu_bar.svg</file>
+        <file>Resources/pictures/game_process/start.svg</file>
+        <file>Resources/pictures/game_process/pause.svg</file>
+        <file>Resources/pictures/game_process/city_green.svg</file>
+        <file>Resources/pictures/game_process/city_grey.svg</file>
+        <file>Resources/pictures/game_process/hq_green.svg</file>
+        <file>Resources/pictures/game_process/hq_grey.svg</file>
+        <file>Resources/pictures/game_process/remote_green.svg</file>
+        <file>Resources/pictures/game_process/remote_grey.svg</file>
+        <file>Resources/pictures/game_process/rural_green.svg</file>
+        <file>Resources/pictures/game_process/rural_grey.svg</file>
+        <file>Resources/pictures/game_process/unknown.svg</file>
+        <file>Resources/pictures/game_process/city_red.svg</file>
+        <file>Resources/pictures/game_process/hq_red.svg</file>
+        <file>Resources/pictures/game_process/remote_red.svg</file>
+        <file>Resources/pictures/game_process/rural_red.svg</file>
+        <file>Resources/pictures/game_process/unknown_red.svg</file>
+        <file>Resources/pictures/game_process/rebel.svg</file>
+        <file>Resources/pictures/game_process/peace.svg</file>
+    </qresource>
+    <qresource prefix="/item_civilian">
+        <file>Resources/pictures/item_civilian/service_discussions.svg</file>
+        <file>Resources/pictures/item_civilian/medical_supplies.svg</file>
+        <file>Resources/pictures/item_civilian/advanced_hygiene.svg</file>
+        <file>Resources/pictures/item_civilian/agri_guidance.svg</file>
+        <file>Resources/pictures/item_civilian/anti_illiteracy.svg</file>
+        <file>Resources/pictures/item_civilian/basic_hygiene.svg</file>
+        <file>Resources/pictures/item_civilian/business_support.svg</file>
+        <file>Resources/pictures/item_civilian/core_health_care.svg</file>
+        <file>Resources/pictures/item_civilian/development_bank.svg</file>
+        <file>Resources/pictures/item_civilian/development_discussions.svg</file>
+        <file>Resources/pictures/item_civilian/ecommunication1.svg</file>
+        <file>Resources/pictures/item_civilian/ecommunication2.svg</file>
+        <file>Resources/pictures/item_civilian/electric_power_supply1.svg</file>
+        <file>Resources/pictures/item_civilian/electric_power_supply2.svg</file>
+        <file>Resources/pictures/item_civilian/expanded_health_care.svg</file>
+        <file>Resources/pictures/item_civilian/export_organization.svg</file>
+        <file>Resources/pictures/item_civilian/infrasturcture_discussions.svg</file>
+        <file>Resources/pictures/item_civilian/job_training.svg</file>
+        <file>Resources/pictures/item_civilian/land_rights.svg</file>
+        <file>Resources/pictures/item_civilian/personal_health_program.svg</file>
+        <file>Resources/pictures/item_civilian/road_repair1.svg</file>
+        <file>Resources/pictures/item_civilian/road_repair2.svg</file>
+        <file>Resources/pictures/item_civilian/school_expansion.svg</file>
+        <file>Resources/pictures/item_civilian/school_regeneration.svg</file>
+        <file>Resources/pictures/item_civilian/school_supplies.svg</file>
+        <file>Resources/pictures/item_civilian/vaccination.svg</file>
+        <file>Resources/pictures/item_civilian/water_expansion.svg</file>
+        <file>Resources/pictures/item_civilian/water_supplies.svg</file>
+    </qresource>
+    <qresource prefix="/item_government">
+        <file>Resources/pictures/item_government/con_institution1.svg</file>
+        <file>Resources/pictures/item_government/con_institution2.svg</file>
+        <file>Resources/pictures/item_government/cor_containment1.svg</file>
+        <file>Resources/pictures/item_government/cor_containment2.svg</file>
+        <file>Resources/pictures/item_government/cor_containment3.svg</file>
+        <file>Resources/pictures/item_government/cor_containment4.svg</file>
+        <file>Resources/pictures/item_government/cor_elimination1.svg</file>
+        <file>Resources/pictures/item_government/cor_elimination2.svg</file>
+        <file>Resources/pictures/item_government/high_eff_purchase.svg</file>
+        <file>Resources/pictures/item_government/judicial_justice1.svg</file>
+        <file>Resources/pictures/item_government/judicial_justice2.svg</file>
+        <file>Resources/pictures/item_government/local_militia.svg</file>
+        <file>Resources/pictures/item_government/professional_police1.svg</file>
+        <file>Resources/pictures/item_government/professional_police2.svg</file>
+        <file>Resources/pictures/item_government/publicity_institution1.svg</file>
+        <file>Resources/pictures/item_government/publicity_institution2.svg</file>
+        <file>Resources/pictures/item_government/regional_representative1.svg</file>
+        <file>Resources/pictures/item_government/regional_representative2.svg</file>
+    </qresource>
+    <qresource prefix="/item_military">
+        <file>Resources/pictures/item_military/air_raid.svg</file>
+        <file>Resources/pictures/item_military/army_civ_combination.svg</file>
+        <file>Resources/pictures/item_military/drone.svg</file>
+        <file>Resources/pictures/item_military/equipment_upgrade1.svg</file>
+        <file>Resources/pictures/item_military/fast_shift.svg</file>
+        <file>Resources/pictures/item_military/fort.svg</file>
+        <file>Resources/pictures/item_military/heavy_ammunition.svg</file>
+        <file>Resources/pictures/item_military/interpreter_guide.svg</file>
+        <file>Resources/pictures/item_military/military_transport.svg</file>
+        <file>Resources/pictures/item_military/na_deployment1.svg</file>
+        <file>Resources/pictures/item_military/na_deployment2.svg</file>
+        <file>Resources/pictures/item_military/na_deployment3.svg</file>
+        <file>Resources/pictures/item_military/na_deployment4.svg</file>
+        <file>Resources/pictures/item_military/precision_guided.svg</file>
+        <file>Resources/pictures/item_military/un_deployment1.svg</file>
+        <file>Resources/pictures/item_military/un_deployment2.svg</file>
+        <file>Resources/pictures/item_military/un_deployment3.svg</file>
+        <file>Resources/pictures/item_military/un_deployment4.svg</file>
+        <file>Resources/pictures/item_military/un_deployment5.svg</file>
+        <file>Resources/pictures/item_military/equipment_upgrade2.svg</file>
+    </qresource>
+    <qresource prefix="/actions_widget">
+        <file>Resources/pictures/actions_widget/corruption.svg</file>
+        <file>Resources/pictures/actions_widget/inflation.svg</file>
+        <file>Resources/pictures/actions_widget/support.svg</file>
+    </qresource>
+    <qresource prefix="/army">
+        <file>Resources/pictures/army/na.svg</file>
+        <file>Resources/pictures/army/un.svg</file>
+        <file>Resources/pictures/army/tuiwu.svg</file>
+        <file>Resources/pictures/army/na_constructing.svg</file>
+        <file>Resources/pictures/army/na_fighting.svg</file>
+        <file>Resources/pictures/army/na_intelligence.svg</file>
+        <file>Resources/pictures/army/un_constructing.svg</file>
+        <file>Resources/pictures/army/un_fighting.svg</file>
+        <file>Resources/pictures/army/un_intelligence.svg</file>
+        <file>Resources/pictures/army/na_moving.svg</file>
+        <file>Resources/pictures/army/un_moving.svg</file>
+        <file>Resources/pictures/army/gun-svgrepo-com.svg</file>
+        <file>Resources/pictures/army/na_con_fighting.svg</file>
+        <file>Resources/pictures/army/na_con_intelligence.svg</file>
+        <file>Resources/pictures/army/na_con_moving.svg</file>
+        <file>Resources/pictures/army/un_con_fighting.svg</file>
+        <file>Resources/pictures/army/un_con_intelligence.svg</file>
+        <file>Resources/pictures/army/un_con_moving.svg</file>
+    </qresource>
+    <qresource prefix="/event">
+        <file>Resources/pictures/event/ev_civilian_casualty.png</file>
+        <file>Resources/pictures/event/ev_un_retreat.png</file>
+        <file>Resources/pictures/event/ev_peace0.png</file>
+        <file>Resources/pictures/event/ev_peacex.png</file>
+    </qresource>
+    <qresource prefix="/menu_widget">
+        <file>Resources/pictures/menu_widget/failure.svg</file>
+        <file>Resources/pictures/menu_widget/stopped.svg</file>
+        <file>Resources/pictures/menu_widget/success.svg</file>
+    </qresource>
+    <qresource prefix="/map_mount_widget">
+        <file>Resources/pictures/map_mount_widget/background.png</file>
+        <file>Resources/pictures/map_mount_widget/icon.png</file>
+    </qresource>
+    <qresource prefix="/map_dessert_widget">
+        <file>Resources/pictures/map_dessert_widget/background.png</file>
+        <file>Resources/pictures/map_dessert_widget/icon.png</file>
+    </qresource>
+</RCC>

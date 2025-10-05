@@ -1,0 +1,14 @@
+<RCC>
+    <qresource prefix="/start">
+        <file>Resources/music/start/1. Deployment.mp3</file>
+    </qresource>
+    <qresource prefix="/game">
+        <file>Resources/music/game/EmeraldDawn.mp3</file>
+        <file>Resources/music/game/3. Concrete Mirage.mp3</file>
+        <file>Resources/music/game/4. Ellusive Prey.mp3</file>
+        <file>Resources/music/game/5. Decisions and Consequences.mp3</file>
+        <file>Resources/music/game/6. Shadows on the Mountain.mp3</file>
+        <file>Resources/music/game/7. Lethal Beauty.mp3</file>
+        <file>Resources/music/game/8. Force of Nature.mp3</file>
+    </qresource>
+</RCC>
